@@ -12,14 +12,14 @@ MolAstria brings computational-chemistry databases, software, tutorials, papers 
 
 | 页面 Page | 内容 What you will find |
 | --- | --- |
-| [[功能导览 · Features|Features]] | 每个栏目做什么、在哪里 · every section at a glance |
-| [[网状查询 · Network query|Network-Query]] | 怎么用，节点和连线怎么算 · how to use it and how it works |
-| [[说明讲解手册 · Explainer Handbook|Explainer-Handbook]] | 19 章目录与中英切换 · chapters and the language switch |
-| [[数据与每周更新 · Data & updates|Data-and-Updates]] | 数据来源、更新时间、收录边界 · sources, schedule, limits |
-| [[AI 实验室与 AI 助手 · AI Lab & assistant|AI-Lab]] | 六步闭环，接入 DeepSeek 与 Muse · the six-step loop, connecting models |
-| [[桌面版 · Desktop app|Desktop-App]] | 下载、第一次打开、在本机运行 UMA · install, first launch, local UMA |
-| [[本地开发 · Development|Development]] | 目录结构、命令、发布流程、约定 · layout, commands, releases, conventions |
-| [[常见问题 · FAQ|FAQ]] | 页面没更新、key 安全吗、数据从哪来 · common questions |
+| [功能导览 · Features](Features) | 每个栏目做什么、在哪里 · every section at a glance |
+| [网状查询 · Network query](Network-Query) | 怎么用，节点和连线怎么算 · how to use it and how it works |
+| [说明讲解手册 · Explainer Handbook](Explainer-Handbook) | 19 章目录与中英切换 · chapters and the language switch |
+| [数据与每周更新 · Data & updates](Data-and-Updates) | 数据来源、更新时间、收录边界 · sources, schedule, limits |
+| [AI 实验室与 AI 助手 · AI Lab & assistant](AI-Lab) | 六步闭环，接入 DeepSeek 与 Muse · the six-step loop, connecting models |
+| [桌面版 · Desktop app](Desktop-App) | 下载、第一次打开、在本机运行 UMA · install, first launch, local UMA |
+| [本地开发 · Development](Development) | 目录结构、命令、发布流程、约定 · layout, commands, releases, conventions |
+| [常见问题 · FAQ](FAQ) | 页面没更新、key 安全吗、数据从哪来 · common questions |
 
 ## 一眼看懂 · At a glance
 
