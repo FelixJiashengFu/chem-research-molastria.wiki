@@ -33,9 +33,9 @@ Typing shows suggestions with kind and entry count; Enter or a click recentres; 
 
 ## 这张网是怎么算的 · How the network is computed
 
-全部在浏览器里、打开页面时现算（约 0.1–0.3 秒），所以每周四目录更新后，节点和连线也跟着更新。代码在 [`public/hub/net-engine.js`](https://github.com/FelixJiashengFu/chem-research-molastria/blob/main/public/hub/net-engine.js)，没有用图形库。
+全部在浏览器里、打开页面时从 2,600 多条目录和 24 个来源现算（普通电脑上约半秒），所以每周四目录更新后，节点和连线也跟着更新。代码在 [`public/hub/net-engine.js`](https://github.com/FelixJiashengFu/chem-research-molastria/blob/main/public/hub/net-engine.js)，没有用图形库。
 
-**节点（约 430 个），五类：**
+**节点（约 480 个），五类：**
 
 1. 目录里的软件与数据库（带官网和简介）。
 2. 标题里至少出现在两个条目中的程序、方法和体系名，如 Shermo、IGMH、sobEDA、C18；排除站长随笔、期刊缩写和普通英文词。
@@ -43,7 +43,7 @@ Typing shows suggestions with kind and entry count; Enter or a click recentres; 
 4. 主题标签。
 5. 资源分类。
 
-说明讲解手册的 19 章也作为条目参与。
+讲解手册的 20 章也作为条目参与。
 
 **连线：** 两个节点在同一条目里一起出现就连线。出现在标题和标签里算 3 分，摘要和正文里算 1 分，按余弦相似度归一化，所以一个到处都有的词不会和谁都连。太宽泛的词（如“教程”“软件”）权重打折；同一个东西的不同写法（DFT 与 密度泛函）不算关系。目录里的软件还会带出同类软件（虚线）。
 
